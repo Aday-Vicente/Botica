@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Felipa", serif;
+    font-size: 24px;
+}
+
+html {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: url(img/bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    background-color: green;
+    justify-content: center;
+    align-items: center;
+}
+
+a.nav-button {
+    padding: 5px 10px;
+    margin: 10px 15px;
+    border: 2px solid darkgreen;
+    background-color: lightgreen;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+h1 {
+    font-size: 52px;
+    text-align: center;
+    margin-top: 25px;
+    color: rgb(0, 179, 0);
+    text-shadow:
+        -2px -2px 0 black,
+        2px -2px 0 black,
+        -2px 2px 0 black,
+        2px 2px 0 black;
+}
+
+main {
+    margin: 0px 10%;
+    flex-grow: 1;
+}
+
+p {
+    border-left: 6px double black;
+    border-right: 6px double black;
+    text-align: center;
+    padding: 15px;
+    background-color: lightgray;
+    margin-top: 15px;
+}
+
+ul {
+    margin-top: 15px;
+    line-height: 50px;
+}
+
+li {
+    color: black;
+    text-shadow:
+        -1px -1px 5px lightgreen,
+        1px -1px 5px lightgreen,
+        -1px 1px 5px lightgreen,
+        1px 1px 5px lightgreen;
+    list-style-type: disc;
+}
+
+ul li::marker {
+color: black;
+}
+
+a.small-link {
+    background-color: lightgreen;
+    color: black;
+    text-decoration: underline;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    width: 100%;
+}
+
+div.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+p.elemento {
+    flex: 1 1 300px;
+}
+
+img.foto-producto {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+span {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: black;
+    text-shadow:
+        -1px -1px 5px lightgreen,
+        1px -1px 5px lightgreen,
+        -1px 1px 5px lightgreen,
+        1px 1px 5px lightgreen;
+}
+
+a.buy-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px auto;
+    padding: 5px 10px;
+    background-color: lightgreen;
+    color: black;
+    border: 2px solid darkgreen;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: white;
+    font-size: 150%;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: darkgreen;
+    color: white;
+    font-size: 150%;
+    transition: all 0.3s ease;
+}
+
+img.foto-presentacion {
+    width: 40%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
